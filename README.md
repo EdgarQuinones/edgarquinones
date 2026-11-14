@@ -2,15 +2,24 @@
 
 ### Game Developer | Computer Science @ University of North Florida
 
-I'm a Computer Science student at the University of North Florida with a passion for game development, particularly gameplay programming and game systems.
+I'm a Computer Science student at the University of North Florida focused on **gameplay programming, game systems, and game development**.
 
-I enjoy designing and implementing engaging mechanics, solving technical challenges, and bringing game ideas to life. My experience includes solo development, game jams, and leading collaborative development teams.
+I enjoy turning game ideas into playable experiences—designing mechanics, building interconnected systems, and solving technical challenges. My experience spans solo projects, game jams, and leading collaborative development teams.
 
 **Interests:** Game Development • Gameplay Programming • Game Systems • Software Engineering
 
 ---
 
 ## Featured Games
+
+### [Perrfect Fortune](https://github.com/EdgarQuinones/Perrfect-Fortune)
+**2D Action-Puzzle Game | Unity & C# | Completed Game Jam Project**
+
+A supernatural temple adventure where fortune shapes each run. Solve cleansing puzzles, battle spirits, and confront a Fire Dragon through melee combat or environmental stun-and-seal mechanics.
+
+Features randomized Opening Fortune challenges, three puzzle types, and a Lucky Reel system whose outcomes are influenced by Happiness and Karma Debt.
+
+Created in approximately seven days for a Lucky Number game jam, with a complete gameplay loop, menus, settings, endings, and replay.
 
 ### [Ground Zero](https://github.com/Hack-Shack-Studios/Ground-Zero)
 **3D First-Person Survival Shooter | Project Lead & Lead Developer**
