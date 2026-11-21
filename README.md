@@ -2,6 +2,8 @@
 
 ### Game Developer | Computer Science @ University of North Florida
 
+**Portfolio Website:** [edgarquinones.github.io](https://edgarquinones.github.io/)
+
 I'm a Computer Science student at the University of North Florida focused on **gameplay programming, game systems, and game development**.
 
 I enjoy turning game ideas into playable experiences—designing mechanics, building interconnected systems, and solving technical challenges. My experience spans solo projects, game jams, and leading collaborative development teams.
