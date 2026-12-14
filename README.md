@@ -12,15 +12,6 @@ I enjoy turning game ideas into playable experiences—designing mechanics, buil
 
 ## Featured Games
 
-### [Perrfect Fortune](https://github.com/EdgarQuinones/Perrfect-Fortune)
-**2D Action-Puzzle Game | Unity & C# | Completed Game Jam Project**
-
-A supernatural temple adventure where fortune shapes each run. Solve cleansing puzzles, battle spirits, and confront a Fire Dragon through melee combat or environmental stun-and-seal mechanics.
-
-Features randomized Opening Fortune challenges, three puzzle types, and a Lucky Reel system whose outcomes are influenced by Happiness and Karma Debt.
-
-Created in approximately seven days for a Lucky Number game jam, with a complete gameplay loop, menus, settings, endings, and replay.
-
 ### [Ground Zero](https://github.com/Hack-Shack-Studios/Ground-Zero)
 **3D First-Person Survival Shooter | Project Lead & Lead Developer**
 
@@ -39,6 +30,15 @@ Led development and contributed to level integration, animation implementation, 
 **2D Puzzle Platformer | Project Lead & Gameplay Programmer**
 
 A vertical climbing platformer where players use a flashlight to navigate a mysterious tree. Features shifting platforms, environmental hazards, and light-based gameplay mechanics.
+
+### [Perrfect Fortune](https://github.com/EdgarQuinones/Perrfect-Fortune)
+**2D Action-Puzzle Game | Unity & C# | Completed Game Jam Project**
+
+A supernatural temple adventure where fortune shapes each run. Solve cleansing puzzles, battle spirits, and confront a Fire Dragon through melee combat or environmental stun-and-seal mechanics.
+
+Features randomized Opening Fortune challenges, three puzzle types, and a Lucky Reel system whose outcomes are influenced by Happiness and Karma Debt.
+
+Created in approximately seven days for a Lucky Number game jam, with a complete gameplay loop, menus, settings, endings, and replay.
 
 ### [Angle of Survival](https://github.com/EdgarQuinones/Angle-of-Survival)
 **2D Arena Survival Shooter | Solo Developer**
