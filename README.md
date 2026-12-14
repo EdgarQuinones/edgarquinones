@@ -1,8 +1,8 @@
 # Edgar Quinones
 
-### Game Developer | Computer Science @ University of North Florida
+### Game Developer | Computer Science Graduate from University of North Florida
 
-I'm a Computer Science student at the University of North Florida focused on **gameplay programming, game systems, and game development**.
+I'm a Computer Science Graduate from the University of North Florida with a love for game development!
 
 I enjoy turning game ideas into playable experiences—designing mechanics, building interconnected systems, and solving technical challenges. My experience spans solo projects, game jams, and leading collaborative development teams.
 
